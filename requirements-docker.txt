@@ -8,7 +8,7 @@ pluginbase==1.0.1
 psycopg2-binary<=2.9.10
 pymongo>=4.6.1
 pysnow>=0.7.17
-python3-nmap>=1.6.0
+python3-nmap>=1.9.1
 tomli>=2.0.1
 vt-py>=0.18.0
 snowflake-connector-python>=3.12.1
