@@ -1,0 +1,302 @@
+#############################
+# AWS - ASSET_SERVICE ICONS #
+#############################
+- AssetService: AWS Account
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_Management-Governance/Res_AWS-Organizations_Account_48.svg">
+- AssetService: AWS Amplify
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Front-End-Web-Mobile/64/Arch_AWS-Amplify_64.svg">
+- AssetService: AWS App Mesh
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_AWS-App-Mesh_64.svg">
+- AssetService: AWS AppStream 2.0
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_End-User-Computing/64/Arch_Amazon-AppStream_64.svg">
+- AssetService: AWS Auto Scaling
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-Auto-Scaling_64.svg">
+- AssetService: AWS CloudFormation
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-CloudFormation_64.svg">
+- AssetService: AWS CloudHSM
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-CloudHSM_64.svg">
+- AssetService: AWS CloudTrail
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-CloudTrail_64.svg">
+- AssetService: AWS CodeArtifact
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Developer-Tools/64/Arch_AWS-CodeArtifact_64.svg">
+- AssetService: AWS CodeBuild
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Developer-Tools/64/Arch_AWS-CodeBuild_64.svg">
+- AssetService: AWS DataSync
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Migration-Transfer/64/Arch_AWS-DataSync_64.svg">
+- AssetService: AWS Database Migration Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_AWS-Database-Migration-Service_64.svg">
+- AssetService: AWS Directory Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Directory-Service_64.svg">
+- AssetService: AWS EC2 Image Builder
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Compute/64/Arch_Amazon-EC2-Image-Builder_64.svg">
+- AssetService: AWS Elastic Load Balancer
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_Elastic-Load-Balancing_64.svg">
+- AssetService: AWS Elastic Load Balancer V2
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_Elastic-Load-Balancing_64.svg">
+- AssetService: AWS Glue
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_AWS-Glue_64.svg">
+- AssetService: AWS Health
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-Health-Dashboard_64.svg">
+- AssetService: AWS IAM
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Identity-and-Access-Management_64.svg">
+- AssetService: AWS IAM Access Analyzer
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_Security-Identity-Compliance/Res_AWS-Identity-Access-Management_IAM-Access-Analyzer_48.svg">
+- AssetService: AWS IAM Roles Anywhere
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_Security-Identity-Compliance/Res_AWS-Identity-Access-Management_IAM-Roles-Anywhere_48.svg">
+- AssetService: AWS Lambda
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Compute/64/Arch_AWS-Lambda_64.svg">
+- AssetService: AWS License Manager
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-License-Manager_64.svg">
+- AssetService: AWS MemoryDB for Redis
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_Amazon-MemoryDB-for-Redis_64.svg">
+- AssetService: AWS Resource Access Manager
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Resource-Access-Manager_64.svg">
+- AssetService: AWS Secrets Manager
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Secrets-Manager_64.svg">
+- AssetService: AWS Security Hub
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Security-Hub_64.svg">
+- AssetService: AWS Systems Manager
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-Systems-Manager_64.svg">
+- AssetService: AWS Trusted Advisor
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-Trusted-Advisor_64.svg">
+- AssetService: AWS WAFv2 Global
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-WAF_64.svg">
+- AssetService: AWS WAFv2 Regional
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-WAF_64.svg">
+- AssetService: AWS WorkSpaces
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_End-User-Computing/64/Arch_Amazon-WorkSpaces-Family_64.svg">
+- AssetService: AWS XRay
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Developer-Tools/64/Arch_AWS-X-Ray_64.svg">
+- AssetService: Amazon API Gateway
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_App-Integration/64/Arch_Amazon-API-Gateway_64.svg">
+- AssetService: Amazon Athena
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-Athena_64.svg">
+- AssetService: Amazon Certificate Manager
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Certificate-Manager_64.svg">
+- AssetService: Amazon Cloud9
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Developer-Tools/64/Arch_AWS-Cloud9_64.svg">
+- AssetService: Amazon CloudFront
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_Amazon-CloudFront_64.svg">
+- AssetService: Amazon CloudSearch
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-CloudSearch_64.svg">
+- AssetService: Amazon CloudWatch
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_Amazon-CloudWatch_64.svg">
+- AssetService: Amazon Cognito
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_Amazon-Cognito_64.svg">
+- AssetService: Amazon Detective
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_Amazon-Detective_64.svg">
+- AssetService: Amazon DocumentDB
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_Amazon-DocumentDB_64.svg">
+- AssetService: Amazon DynamoDB
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_Amazon-DynamoDB_64.svg">
+- AssetService: Amazon DynamoDB Accelerator (DAX)
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_Database/Res_Amazon-DynamoDB_Amazon-DynamoDB-Accelerator_48.svg">
+- AssetService: Amazon EC2
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Compute/64/Arch_Amazon-EC2_64.svg">
+- AssetService: Amazon ElastiCache for Redis
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_Amazon-ElastiCache_64.svg">
+- AssetService: Amazon Elastic Beanstalk
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Compute/64/Arch_AWS-Elastic-Beanstalk_64.svg">
+- AssetService: Amazon Elastic Block Storage
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Storage/64/Arch_Amazon-Elastic-Block-Store_64.svg">
+- AssetService: Amazon Elastic Container Registry
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Containers/64/Arch_Amazon-Elastic-Container-Registry_64.svg">
+- AssetService: Amazon Elastic Container Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Containers/64/Arch_Amazon-Elastic-Container-Service_64.svg">
+- AssetService: Amazon Elastic File System
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Storage/64/Arch_Amazon-EFS_64.svg">
+- AssetService: Amazon Elastic Kubernetes Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Containers/64/Arch_Amazon-Elastic-Kubernetes-Service_64.svg">
+- AssetService: Amazon Elastic MapReduce
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-EMR_64.svg">
+- AssetService: AWS Global Accelerator
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_AWS-Global-Accelerator_64.svg">
+- AssetService: Amazon GuardDuty
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_Amazon-GuardDuty_64.svg">
+- AssetService: Amazon Key Management Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Key-Management-Service_64.svg">
+- AssetService: Amazon Keyspaces
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_Amazon-Keyspaces_64.svg">
+- AssetService: Amazon Kinesis Data Analytics
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-Kinesis-Data-Analytics_64.svg">
+- AssetService: Amazon Kinesis Data Firehose
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-Kinesis-Data-Firehose_64.svg">
+- AssetService: Amazon Kinesis Data Streams
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-Kinesis-Data-Streams_64.svg">
+- AssetService: Amazon MQ
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-MQ_64.svg">
+- AssetService: Amazon Macie
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_Amazon-Macie_64.svg">
+- AssetService: Amazon Managed Blockchain
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Blockchain/64/Arch_Amazon-Managed-Blockchain_64.svg">
+- AssetService: Amazon Managed Streaming for Apache Kafka
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-Managed-Streaming-for-Apache-Kafka_64.svg">
+- AssetService: Amazon Neptune
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_Amazon-Neptune_64.svg">
+- AssetService: Amazon OpenSearch Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-OpenSearch-Service_64.svg">
+- AssetService: Amazon Quantum Ledger Database
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Blockchain/64/Arch_Amazon-Quantum-Ledger-Database_64.svg">
+- AssetService: Amazon Redshift
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-Redshift_64.svg">
+- AssetService: Amazon Relational Database Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Database/64/Arch_Amazon-RDS_64.svg">
+- AssetService: Amazon Route53
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_Amazon-Route-53_64.svg">
+- AssetService: Amazon S3
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Storage/64/Arch_Amazon-Simple-Storage-Service_64.svg">
+- AssetService: Amazon SageMaker
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Machine-Learning/64/Arch_Amazon-SageMaker_64.svg">
+- AssetService: Amazon Shield Advanced
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_AWS-Shield_64.svg">
+- AssetService: Amazon Simple Notification Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_App-Integration/64/Arch_Amazon-Simple-Notification-Service_64.svg">
+- AssetService: Amazon Simple Queue Service
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_App-Integration/64/Arch_Amazon-Simple-Queue-Service_64.svg">
+- AssetService: Amazon VPC
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_Amazon-Virtual-Private-Cloud_64.svg">
+- AssetService: Amazon Virtual Private Cloud
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_Amazon-Virtual-Private-Cloud_64.svg">
+- AssetService: Amazon Managed Workflows for Apache Airflow
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_App-Integration/64/Arch_Amazon-Managed-Workflows-for-Apache-Airflow_32.svg">
+- AssetService: AWS CodeDeploy
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Developer-Tools/64/Arch_AWS-CodeDeploy_64.svg">
+- AssetService: Amazon Redshift Serverless
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-Redshift_64.svg">
+- AssetService: Amazon Elastic MapReduce Serverless
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Analytics/64/Arch_Amazon-EMR_64.svg">
+- AssetService: Amazon Inspector V2
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Security-Identity-Compliance/64/Arch_Amazon-Inspector_64.svg">
+- AssetService: AWS Site-to-Site VPN
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_AWS-Site-to-Site-VPN_64.svg">
+- AssetService: AWS Fault Injection Simulator
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Management-Governance/64/Arch_AWS-Fault-Injection-Simulator_64.svg">
+- AssetService: AWS VPC Lattice
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_Amazon-VPC-Lattice_64.svg">
+- AssetService: Amazon Elastic Transcoder
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Media-Services/64/Arch_Amazon-Elastic-Transcoder_64.svg">
+- AssetService: AWS PrivateLink
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_AWS-PrivateLink_64.svg">
+- AssetService: AWS Verified Access
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Networking-Content-Delivery/64/Arch_AWS-Verified-Access_64.svg">
+- AssetService: Amazon Bedrock
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Artificial-Intelligence/64/Arch_Amazon-Bedrock_64.svg">
+- AssetService: Amazon Q Business
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Arch_Artificial-Intelligence/64/Arch_Amazon-Q_64.svg">
+#########################################
+# AWS - ASSET_SERVICE + COMPONENT ICONS #
+#########################################
+
+#######
+# GCP #
+#######
+- AssetService: Google CloudSQL
+  ImageTag: <img src="https://iconography.electriceye.lol/GCP/cloud_sql/cloud_sql.svg">
+- AssetService: Google Compute Engine
+  ImageTag: <img src="https://iconography.electriceye.lol/GCP/compute_engine/compute_engine.svg">
+- AssetService: Google Kubernetes Engine
+  ImageTag: <img src="https://iconography.electriceye.lol/GCP/google_kubernetes_engine/google_kubernetes_engine.svg">
+- AssetService: Google Cloud Storage
+  ImageTag: <img src="https://iconography.electriceye.lol/GCP/cloud_storage/cloud_storage.svg">
+- AssetService: Google Cloud IAM
+  ImageTag: <img src="https://iconography.electriceye.lol/GCP/identity_and_access_management/identity_and_access_management.svg">
+- AssetService: Google Cloud BigQuery
+  ImageTag: <img src="https://iconography.electriceye.lol/GCP/bigquery/bigquery.svg">
+##############
+# SERVICENOW #
+##############
+- AssetService: System Plugins
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_General-Icons/Res_48_Light/Res_Toolkit_48_Light.svg">
+- AssetService: System Properties
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_General-Icons/Res_48_Light/Res_Gear_48_Light.svg">
+- AssetService: Servicenow Users
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_General-Icons/Res_48_Light/Res_Users_48_Light.svg">
+#######
+# OCI #
+#######
+- AssetService: Oracle Cloud Compute
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Compute/Virtual+Machine.svg">
+- AssetService: Oracle Cloud Load Balancer
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Networking/Load+Balancer+LB.svg">
+- AssetService: Oracle Container Instance Serivce
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Developer+services/Containers.svg">
+- AssetService: Oracle Container Engine for Kubernetes
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Developer+services/Container+Service.svg">
+- AssetService: Oracle Cloud Virtual Cloud Network
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Networking/Virtual+Cloud+Network+VCN_red.svg">
+- AssetService: Oracle Autonomous Database
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Database/OCI/Database/Autonomous+Database.svg">
+- AssetService: Oracle MySQL Database Service
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Database/MySQL+Database+System.svg">
+- AssetService: Oracle NoSQL Database Cloud Service
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Database/No+SQL+Database.svg">
+- AssetService: Oracle Search with OpenSearch
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Database/OpenSearch.svg">
+- AssetService: Oracle Object Storage
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Storage/Object+Storage.svg">
+- AssetService: Oracle File Storage
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Storage/File+Storage.svg">
+- AssetService: Oracle Cloud Functions
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Compute/Functions.svg">
+- AssetService: Oracle Container Registry
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Developer+services/Container+Registry.svg">
+- AssetService: Oracle Artifact Registry
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Developer+services/Application+Dependency+Management+(ADM).svg">
+- AssetService: Oracle Cloud Compute Management
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Compute/Instance+Pools.svg">
+- AssetService: Oracle Block Storage
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Storage/Block+Storage.svg">
+- AssetService: Oracle GoldenGate
+  ImageTag: <img src="https://iconography.electriceye.lol/OCI/Database/GoldenGate.svg">
+########
+# M365 #
+########
+- AssetService: Microsoft 365 Defender
+  ImageTag: <img src="https://iconography.electriceye.lol/M365/microsoft_defender_atp_adapter.png">
+- AssetService: Microsoft 365 Conditional Access
+  ImageTag: <img src="https://iconography.electriceye.lol/M365/Conditional-Access.svg">
+- AssetService: Azure Active Directory
+  ImageTag: <img src="https://iconography.electriceye.lol/Azure/identity/10221-icon-service-Azure-Active-Directory.svg">
+##############
+# SALESFORCE #
+##############
+- AssetService: Salesforce Users
+  ImageTag: <img src="https://iconography.electriceye.lol/Salesforce/SalesforceEmployees.svg">
+- AssetService: Salesforce Threat Detection
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_Security-Identity-Compliance/Res_AWS-Security-Hub_Finding_48.svg">
+- AssetService: Salesforce Enhanced Transaction Security
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_Security-Identity-Compliance/Res_AWS-Identity-Access-Management_Data-Encryption-Key_48.svg">
+- AssetService: Salesforce Single Sign-On
+  ImageTag: <img src="https://iconography.electriceye.lol/AWS/Res_General-Icons/Res_48_Light/Res_SAML-token_48_Light.svg">
+#########
+# AZURE #
+#########
+- AssetService: Azure Virtual Network
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Virtual-Networks.svg">
+- AssetService: Azure Virtual Machine
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Virtual-Machine.svg">
+- AssetService: Azure Disk Storage
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Disks.svg">
+- AssetService: Azure Storage Account
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Storage-Accounts.svg">
+- AssetService: Azure SQL Server
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/SQL-Server.svg">
+- AssetService: Azure Database for MySQL Server
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Azure-Database-MySQL-Server.svg">
+- AssetService: Azure Database for PostgreSQL Server
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Azure-Database-PostgreSQL-Server.svg">
+- AssetService: Azure Network Security Group
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Network-Security-Groups.svg">
+- AssetService: Microsoft Defender for Cloud
+  ImageTag: <img src="https://raw.githubusercontent.com/Azure/Azure-Security-Center/master/.github/images/asc.png">
+- AssetService: Azure Application Insights
+  ImageTag: <img src="https://code.benco.io/icon-collection/azure-icons/Application-Insights.svg">
+#############
+# SNOWFLAKE #
+#############
+- AssetService: Snowflake Users
+  ImageTag: <img src="https://iconography.electriceye.lol/Snowflake/snowflake_users2.svg">
+- AssetService: Snowflake Account
+  ImageTag: <img src="https://iconography.electriceye.lol/Snowflake/snowflake_account.svg">
+- AssetService: Snowflake Password Policy
+  ImageTag: <img src="https://iconography.electriceye.lol/Snowflake/snowflake_policy.svg">
